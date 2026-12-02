@@ -27,8 +27,18 @@ draft: false
 - **Y. Iwatani**, H. Asada, and S. Kawai, "POD, DMD, and resolvent analysis of transonic airfoil buffet", AIAA SCITECH 2022 Forum, 2022-0461, (2022)
 
 ## Conference talks
+### 2026
+
+- **Y. Iwatani**, K. Taira, and S. Kawai, "Forcing-informed resolvent analysis for uncovering self-sustained flow mechanisms", 79th Annual Meeting of the Division of Fluid Dynamics, Orlando, USA, Nov., 2026, **selected as DFD-Interact session**
+
+- **Y. Iwatani**, K. Taira, and S. Kawai, "Forcing-informed (FI) resolvent analysis: Analysis of self-sustained flow mechanisms *(in Japanese)*", [JSFM Annual Meeting](https://www2.nagare.or.jp/nenkai2026/), Nagano, Japan, Sep., 2026
+
+- **Y. Iwatani**, K. Taira, and S. Kawai, "Data-Driven Forcing-Informed Resolvent Analysis", TSFP14, Heidelberg, Germany, July, 2026
+
+- **Y. Iwatani**, K. Taira, and S. Kawai, "Forcing-informed input-output analysis of self-sustaining mechanisms in boundary layer transitions over heated and cooled walls", DLES15, Delft, Netherland, May, 2026
+
 ### 2025
-- **Y. Iwatani** and S. Kawai, "A domino effect in delayed subharmonic transition in wall-cooled boundary layer transition", 78th Annual Meeting of the Division of Fluid Dynamics, Huston, TX, USA, Nov, 2025
+- **Y. Iwatani** and S. Kawai, "A domino effect in delayed subharmonic transition in wall-cooled boundary layer transition", 78th Annual Meeting of the Division of Fluid Dynamics, Huston, TX, USA, Nov., 2025
 
 - Shigetaka Kawai, **Y. Iwatani**, C. Eto, and Soshi Kawai, "Robust transition sensor for wall-modeled large-eddy simulation detecting turbulent breakdown in transitional boundary layers", 78th Annual Meeting of the Division of Fluid Dynamics, Huston, TX, USA, Nov, 2025
 
