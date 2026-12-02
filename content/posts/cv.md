@@ -5,10 +5,9 @@ url: "cv"
 draft: false
 ---
 
-## Yuta Iwatani
+## Yuta Iwatani - [Download my CV](assets/Yuta-Iwatani-CV.pdf)
 - Ph.D. (Engineering), 2026
 - Master of Engineering, 2023
-- JSPS Research Fellowship for Young Scientists, DC1,  2023/04-2026/03
 ---
 
 ## Education
@@ -19,7 +18,8 @@ draft: false
 --- 
 
 ## Awards
-2021 第35回数値流体力学シンポジウム 若手優秀講演表彰 [[link]](https://www2.nagare.or.jp/cfd/cfd35/award.html)
+- 2021 第35回数値流体力学シンポジウム 若手優秀講演表彰 [[link]](https://www2.nagare.or.jp/cfd/cfd35/award.html)
+- JSPS Research Fellowship for Young Scientists, DC1,  2023/04-2026/03
 
 --- 
 
