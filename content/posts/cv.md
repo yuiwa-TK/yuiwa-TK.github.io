@@ -5,7 +5,7 @@ url: "cv"
 draft: false
 ---
 
-## Yuta Iwatani - [Download my CV](assets/Yuta-Iwatani-CV.pdf)
+## Yuta Iwatani - [Download my CV](/assets/Yuta-Iwatani-CV.pdf)
 - Ph.D. (Engineering), 2026
 - Master of Engineering, 2023
 ---
